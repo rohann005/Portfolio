@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth; /* smooth scrolling when clicking nav links */
+}
+
+body {
+  @apply bg-ink-900 font-sans text-slate-300 antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+/* Reusable style "recipes". Use them as normal class names, e.g. className="glass". */
+@layer components {
+  .glass {
+    @apply rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-md;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-accent-violet to-accent-sky bg-clip-text text-transparent;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition duration-200;
+  }
+  .btn-primary {
+    @apply btn bg-gradient-to-r from-accent-violet to-accent-sky text-ink-900 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent-violet/30;
+  }
+  .btn-ghost {
+    @apply btn border border-white/15 text-slate-200 hover:border-accent-sky/60 hover:bg-white/5;
+  }
+  /* Wrapper that keeps every section the same width and spacing */
+  .section {
+    @apply mx-auto max-w-6xl scroll-mt-16 px-5 py-20 sm:px-8 sm:py-28;
+  }
+}
+
+/* Respect people who turn off animations in their system settings */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
