@@ -13,7 +13,7 @@ export const projects = [
       "A full-stack web app for managing employee records, with a React frontend and a Node.js, Express and MongoDB backend.",
     technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
     image: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/rohann005/Ledger-Bank-Project.git",
     liveUrl: "",
   },
   {
@@ -22,8 +22,8 @@ export const projects = [
       "A REST API backend for recording and managing ledger entries, built with Node.js, Express and MongoDB and tested with Postman.",
     technologies: ["Node.js", "Express.js", "MongoDB", "REST API", "Postman"],
     image: "",
-    githubUrl: "",
-    liveUrl: "",
+    githubUrl: "https://github.com/rohann005/Ledger-Bank-Project.git",
+    liveUrl: "https://frontend-lemon-seven-74.vercel.app/",
   },
   {
     title: "ChillyCafe",
